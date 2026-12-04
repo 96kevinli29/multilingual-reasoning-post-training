@@ -1,0 +1,32 @@
+{
+ "en": {
+  "math": "Solve the following math problem step by step, reasoning entirely in English. The last line of your response should be of the form Answer: $Answer (without quotes), where $Answer is the answer to the problem.\n\n",
+  "choice": "Answer the following multiple-choice question step by step, reasoning entirely in English. The last line of your response should be of the form Answer: $Answer (without quotes), where $Answer is the letter of the correct option.\n\n",
+  "end": "\n\nRemember to put your answer on its own line after \"Answer:\"."
+ },
+ "zh": {
+  "math": "请全程用中文逐步推理并解决以下数学问题。你回复的最后一行应为 Answer: $Answer 的形式（不带引号），其中 $Answer 是问题的答案。\n\n",
+  "choice": "请全程用中文逐步推理并回答以下选择题。你回复的最后一行应为 Answer: $Answer 的形式（不带引号），其中 $Answer 是正确选项的字母。\n\n",
+  "end": "\n\n记住在\"Answer:\"之后另起一行写上你的答案。"
+ },
+ "es": {
+  "math": "Resuelve el siguiente problema matemático paso a paso, razonando enteramente en español. La última línea de tu respuesta debe tener la forma Answer: $Answer (sin comillas), donde $Answer es la respuesta al problema.\n\n",
+  "choice": "Responde la siguiente pregunta de opción múltiple paso a paso, razonando enteramente en español. La última línea de tu respuesta debe tener la forma Answer: $Answer (sin comillas), donde $Answer es la letra de la opción correcta.\n\n",
+  "end": "\n\nRecuerda poner tu respuesta en su propia línea después de \"Answer:\"."
+ },
+ "fr": {
+  "math": "Résous le problème de mathématiques suivant étape par étape, en raisonnant entièrement en français. La dernière ligne de ta réponse doit être de la forme Answer: $Answer (sans guillemets), où $Answer est la réponse au problème.\n\n",
+  "choice": "Réponds à la question à choix multiples suivante étape par étape, en raisonnant entièrement en français. La dernière ligne de ta réponse doit être de la forme Answer: $Answer (sans guillemets), où $Answer est la lettre de la bonne option.\n\n",
+  "end": "\n\nN'oublie pas de mettre ta réponse sur sa propre ligne après \"Answer:\"."
+ },
+ "ar": {
+  "math": "حل المسألة الرياضية التالية خطوة بخطوة مع التفكير بالكامل باللغة العربية. يجب أن يكون السطر الأخير من ردك بالصيغة Answer: $Answer (بدون علامات اقتباس) حيث $Answer هو إجابة المسألة.\n\n",
+  "choice": "أجب عن سؤال الاختيار من متعدد التالي خطوة بخطوة مع التفكير بالكامل باللغة العربية. يجب أن يكون السطر الأخير من ردك بالصيغة Answer: $Answer (بدون علامات اقتباس) حيث $Answer هو حرف الخيار الصحيح.\n\n",
+  "end": "\n\nتذكر أن تضع إجابتك في سطر منفصل بعد \"Answer:\"."
+ },
+ "ru": {
+  "math": "Решите следующую математическую задачу шаг за шагом, рассуждая полностью на русском языке. Последняя строка вашего ответа должна иметь вид Answer: $Answer (без кавычек), где $Answer — ответ на задачу.\n\n",
+  "choice": "Ответьте на следующий вопрос с несколькими вариантами ответа шаг за шагом, рассуждая полностью на русском языке. Последняя строка вашего ответа должна иметь вид Answer: $Answer (без кавычек), где $Answer — буква правильного варианта.\n\n",
+  "end": "\n\nНе забудьте написать ответ на отдельной строке после \"Answer:\"."
+ }
+}

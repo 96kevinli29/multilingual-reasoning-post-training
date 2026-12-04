@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use the models, the data or the benchmark, please cite the paper.
+title: What Does Post-Training Change in Multilingual Reasoning?
+authors:
+  - {family-names: Li, given-names: Hongyang}
+  - {family-names: Li, given-names: Xiao}
+  - {family-names: Wu, given-names: Caesar}
+  - {family-names: Danoy, given-names: Grégoire}
+  - {family-names: Bouvry, given-names: Pascal}
+preferred-citation:
+  type: article
+  title: What Does Post-Training Change in Multilingual Reasoning?
+  authors:
+    - {family-names: Li, given-names: Hongyang}
+    - {family-names: Li, given-names: Xiao}
+    - {family-names: Wu, given-names: Caesar}
+    - {family-names: Danoy, given-names: Grégoire}
+    - {family-names: Bouvry, given-names: Pascal}
+  journal: arXiv preprint arXiv:2609.37104
+  year: 2026
+  url: https://arxiv.org/abs/2609.37104

@@ -1,0 +1,9 @@
+# tables only: numpy is enough
+numpy
+# evaluation
+vllm>=0.11
+transformers
+datasets
+langid
+math-verify[antlr4_13_2]
+# RL reward: fasttext; training: see train/README.md
