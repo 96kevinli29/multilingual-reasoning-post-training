@@ -15,7 +15,9 @@ AAAI 2027
 
 ![Where 100 non-English responses end up at each stage](assets/overview.png)
 
-Ask Qwen3-4B a math problem in Spanish and it usually finds the answer, but it reasons in English. We follow one model from
+Ask Qwen3-4B a math problem in Spanish and it usually finds the answer, but it reasons in English. A user who cannot read
+that reasoning cannot check it, learn from it, or catch an unsafe step, so the same model serves them less fairly and less
+safely. We follow one model from
 release through multilingual SFT to RL and check whether each response is **correct**, **in the requested language** and
 **finished**. Only then do we call it *delivered*.
 
